@@ -190,7 +190,7 @@ Display recommendations
 
 ## 👨‍💻 Author
 
-**Ashutosh Pandey**
+**Dipti Das**
 
 Python + Streamlit Movie Recommendation Project.
 
